@@ -1,0 +1,23 @@
+LUXMART — BURGUNDY LUXURY WEBSITE
+
+This package contains the complete website. Open index.html to preview locally.
+
+PUBLISHING
+- Upload the CONTENTS of this folder to the root of your hosting / GitHub Pages repository.
+- Keep the images, css and js folders in the same locations.
+- The site uses relative asset paths, so it can run on GitHub Pages or ordinary static hosting.
+
+IMPORTANT BEFORE PUBLISHING
+1. Contact / WhatsApp: the source project contained +92 300 0000000 as a placeholder. Replace it everywhere with the correct business number (international digits only in wa.me links and window.WA).
+2. Domain SEO: canonical URLs, Open Graph URLs, sitemap.xml and robots.txt currently use https://www.luxmart.pk/. If the site is hosted on another domain or GitHub Pages, update those URLs to the real live address.
+3. Product details, prices, delivery coverage and payment methods should be confirmed by the store owner before accepting orders.
+
+DESIGN / FUNCTIONALITY
+- Burgundy, warm ivory and champagne-gold luxury styling.
+- Responsive desktop and mobile layouts.
+- Mobile navigation menu.
+- Men / Women filters on watches and perfumes collections.
+- Product detail pages and order form flow.
+- Order form opens a WhatsApp message using the number configured in order.html.
+- About page includes a Karachi city reference map; it is not a verified shop address.
+- No invented customer testimonials are displayed. Customers are invited to send genuine feedback.
